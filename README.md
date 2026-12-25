@@ -2,8 +2,8 @@
 Assignment- 1 Data exploration Excel
   
 Raw data
-
-						
+				
+					
 Product ID	Product Name	Brand Name	Price ($)	Quantity	Category
 28-JAN-US	Laptop	Dell	1000	30	Electronics
 15-FEB-US	Sneakers	Nike	80	15	Fashion
@@ -39,6 +39,85 @@ Product ID	Product Name	Brand Name	Price ($)	Quantity	Category
 02-DEC-CA	Jeans	Levi's	50	50	Fashion
 17-JUN-IN	Laptop	HP	950	25	Electronics
 09-JUL-FR	Watch	Casio	100	20	Accessories
+<img width="698" height="911" alt="image" src="https://github.com/user-attachments/assets/c332e5df-b234-4040-9248-c1a61347abaf" />
+					
+
+**TASKS**
+**BASIC DATA EXPLORATION**
+
+
+
+**1.Sum,Count,Average.**
+~ Sum()
+Purpose         : Calculate the total price of all products.
+Applied Formula : =Sum(E2:E35)
+**Result**			: 10,100
+
+~ CountA()
+Purpose         : Count total no of products.
+Applied Formula : =COUNTA(C2:C35)
+**Result**      : 34
+
+~ Average()
+Purpose         : Find the average product price.
+Applied Formula : =AVERAGE(E2:E35)
+**Result**      : 297.058235
+
+**2.MINIMUM AND MAXIMUM FUNCTIONS**
+~ MIN() 
+Purpose         : Find the minimum product price.
+Applied Formula : =MIN(E2:E35)
+**Result**          : 30
+
+~MAX()
+Purpose         : Find the maximum product price.
+Applied Formula : =MAX(E2:E35)
+**Result**          : 100
+
+**3.LOGICAL FUNCTION**
+~ IF()
+Purpose         : Classify products as High Price or Standard Price
+Applied Formula : =IF(E1>500,"HIGH PRICE","Standard Price")
+**Result**         : High Price
+
+**4.CONDITIONAL FUNCTIONS**
+~ SUMIF()
+Purpose         : To calculate the total price of the products in the Electronics category
+Applied Formula : =SUMIF(H1:H35,"ELECTRONICS",E1:E35)
+**Result**      : 8050
+
+~ COUNTIF()
+Purpose         : To determine the number of products with a price less than $100
+Applied Formula : =COUNTIF(E1:E35,"<100")
+**Result**      : 11
+
+**5.TEXT FORMATTING  - LEFT,RIGHT,MID**
+~ LEFT()
+Purpose         : Extract Day from Product ID
+Applied Formula : =LEFT(A2,2)
+**Result**          : 28
+
+~ RIGHT()
+Purpose         : Extract Country from Product ID
+Applied Formula : =RIGHT(A2,2)
+**Result**      : US
+
+~ MID()
+Purpose         : Extract Month from Product ID
+Applied Formula : =MID(A2,4,3)
+**Result**      : JAN
+
+
+
+
+
+
+
+
+
+
+
+
 					
 					
 					
@@ -984,27 +1063,7 @@ Product ID	Product Name	Brand Name	Price ($)	Quantity	Category
 					
 					
 					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-<img width="698" height="26001" alt="image" src="https://github.com/user-attachments/assets/78188f2c-7dfb-42b2-8bc2-72de446b1594" />
+	
 						
 						
 						
